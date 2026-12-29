@@ -6,7 +6,11 @@ from bs4 import BeautifulSoup
 PAGE = "https://www.avonworth.k12.pa.us/departments/food-service/cafeteria-menus"
 LINK = re.compile(r"Primary/Elementary Lunch Menu\s+([A-Za-z]+)\s+(\d{4})", re.I)
 OUT = pathlib.Path("menu.json")
-UA = {"User-Agent": "avonworth-lunch-trmnl"}
+UA = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/pdf,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 PROMPT = """This is a school lunch calendar for {month}. Return ONLY JSON:
 {{"days":[{{"date":"YYYY-MM-DD","main":"...","grab":"...","veg":["..."],"note":""}}]}}
 One object per date that has lunch. main = Main Entree row, grab = Grab-n-Go row,
