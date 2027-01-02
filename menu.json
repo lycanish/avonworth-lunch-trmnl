@@ -1,197 +1,21 @@
-{
- "days": [
-  {
-   "date": "2026-12-01",
-   "main": "Hot Dog on a Bun",
-   "grab": "Smucker's Uncrustable with Grahams & Yogurt",
-   "veg": [
-    "French Fries",
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-02",
-   "main": "Saucy Meatballs with Garlic Knot",
-   "grab": "MYO Pizza Kit",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Vegetable Juice",
-    "Chickpea Salad"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-03",
-   "main": "Popcorn Chicken with Soft Pretzel Stick",
-   "grab": "Tostitos with Cheese Dip & Salsa",
-   "veg": [
-    "Coleslaw",
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Chickpea Salad"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-04",
-   "main": "Big Daddy's Pizza",
-   "grab": "Yogurt, Benefit Bar & String Cheese",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Chickpea Salad"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-07",
-   "main": "Toasty Grilled Cheese Sandwich",
-   "grab": "Italian Hoagie",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers"
-   ],
-   "note": "Lucky Tray Day!"
-  },
-  {
-   "date": "2026-12-08",
-   "main": "Tostitos with Taco Seasoned Beef & Cheese Sauce",
-   "grab": "Smucker's Uncrustable with Grahams & Yogurt",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Cowboy Caviar",
-    "Vegetable Juice"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-09",
-   "main": "Meatball Ramen Noodle Bowl with Breadstick",
-   "grab": "Peach Berry Yogurt Parfait with Breakfast Bites",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Cowboy Caviar"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-10",
-   "main": "French Toast Sticks with Sausage & Yogurt",
-   "grab": "Grilled Chicken Salad with Snack Crackers",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Cowboy Caviar",
-    "Vegetable Juice"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-11",
-   "main": "Stuffed Crust Pizza",
-   "grab": "Breakfast Bundle with Cereal, Hard Cooked Egg & Yogurt",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Cowboy Caviar"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-14",
-   "main": "Cheeseburger on a Bun",
-   "grab": "Tortilla Chips with Cheese Dip & Salsa",
-   "veg": [
-    "French Fries",
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers"
-   ],
-   "note": "Happy Birthday Day!"
-  },
-  {
-   "date": "2026-12-15",
-   "main": "Chicken & Vegetable Potstickers with Popcorn Chicken",
-   "grab": "MYO Pizza Kit",
-   "veg": [
-    "Peas & Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Vegetable Juice"
-   ],
-   "note": "Try Something New!"
-  },
-  {
-   "date": "2026-12-16",
-   "main": "Fruit Loops Waffle with Smoothie",
-   "grab": "Chicken Snack Wrap with Goldfish Crackers",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-17",
-   "main": "Chicken Tenders with Goldfish Crackers",
-   "grab": "Smucker's Uncrustable with Grahams & Yogurt",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers",
-    "Vegetable Juice"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-18",
-   "main": "Big Daddy Pizza",
-   "grab": "Yogurt, Benefit Bar & String Cheese",
-   "veg": [
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers"
-   ],
-   "note": ""
-  },
-  {
-   "date": "2026-12-21",
-   "main": "Chicken Nuggets with Snowman Pretzel",
-   "grab": "Snowman Soft Pretzel with String Cheese & SF Seeds",
-   "veg": [
-    "Snowman Noses",
-    "Broccoli Trees",
-    "Sliced Cucumbers"
-   ],
-   "note": "First Day of Winter!"
-  },
-  {
-   "date": "2026-12-22",
-   "main": "Bagel Pizzas",
-   "grab": "Breakfast Bundle with Cereal, Hard Cooked Egg & Yogurt",
-   "veg": [
-    "Emoji Fries",
-    "Baby Carrots",
-    "Romaine Salad",
-    "Sliced Cucumbers"
-   ],
-   "note": ""
-  }
- ],
- "sources": {}
-}
+{"days":[
+{"date":"2027-01-04","main":"Chicken Patty Sandwich","grab":"Horchata Yogurt Parfait & Breakfast Bar","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Smile Fries"],"note":"Welcome Back!"},
+{"date":"2027-01-05","main":"Cosmic Belgian Waffle with Yogurt & Sausage","grab":"Italian Hoagie","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Celery Sticks","Vegetable Juice"],"note":"Breakfast for Lunch!"},
+{"date":"2027-01-06","main":"Mini Corn Dogs","grab":"Smucker's Uncrustable with Grahams & Yogurt","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Fava Bean Crisps"],"note":"Lucky Tray Day!"},
+{"date":"2027-01-07","main":"Chicken Smackers with Mashed Potatoes & Breadstick","grab":"Crispy Crackers with No Nut Butter & Cheese Cubes","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Golden Corn","Vegetable Juice"],"note":""},
+{"date":"2027-01-08","main":"Big Daddy's Cheese Pizza","grab":"Breakfast Bundle with Cereal, Hard Cooked Egg & Yogurt","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Broccoli Florets"],"note":""},
+{"date":"2027-01-11","main":"Chicken Drumstick & Dinner Roll","grab":"Tostitos with Cheese Dip & Salsa","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Baked Beans"],"note":""},
+{"date":"2027-01-12","main":"Chicken Alfredo Pasta with Breadstick","grab":"MYO Pizza with Flatbread Wedges, Mozzarella & Marinara","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Broccoli Florets","Vegetable Juice"],"note":""},
+{"date":"2027-01-13","main":"French Toast Sticks with Sausage & Yogurt","grab":"Yogurt, Benefit Bar & String Cheese","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Celery Sticks"],"note":""},
+{"date":"2027-01-14","main":"Doritos Walking Taco with Seasoned Beef, Lettuce & Cheese","grab":"Smucker's Uncrustable with Grahams & Yogurt","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Sweet Yellow Corn","Vegetable Juice"],"note":""},
+{"date":"2027-01-15","main":"Pizza Bagels","grab":"Chicken Snack Wrap with Goldfish Crackers","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers"],"note":"National Bagel Day!"},
+{"date":"2027-01-19","main":"Chicken Nuggets with Popcorn Snack","grab":"Smucker's Uncrustable with Popcorn & Yogurt","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Vegetable Juice"],"note":"National Popcorn Day!"},
+{"date":"2027-01-20","main":"Macaroni & Cheese with Garlic Breadstick","grab":"Grilled Chicken Salad with Snack Crackers","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Fava Bean Crisps"],"note":""},
+{"date":"2027-01-21","main":"Confetti Pancakes with Hard Cooked Egg","grab":"Italian Hoagie","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Vegetable Juice"],"note":""},
+{"date":"2027-01-22","main":"Stuffed Crust Pizza","grab":"Breakfast Bundle with Cereal, Hard Cooked Egg & Yogurt","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Broccoli Florets"],"note":""},
+{"date":"2027-01-25","main":"Yummy Cheeseburger Sliders","grab":"Go Bananas Berry Smoothie & Breakfast Bites","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Smiley Fries"],"note":""},
+{"date":"2027-01-26","main":"Mozzarella Cheese Sticks with Marinara","grab":"Chicken Snack Wrap with Goldfish Crackers","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Vegetable Juice"],"note":""},
+{"date":"2027-01-27","main":"Popcorn Chicken with Soft Pretzel Twist","grab":"Tostitos with Cheese Dip & Salsa","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Baked Beans"],"note":""},
+{"date":"2027-01-28","main":"Meatballs in Sauce with Garlic Knot","grab":"MYO Pizza with Flatbread Wedges, Mozzarella & Marinara","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Vegetable Juice"],"note":"Happy Birthday Day!"},
+{"date":"2027-01-29","main":"Big Daddy's Cheese Pizza","grab":"Yogurt, Benefit Bar & String Cheese","veg":["Baby Carrots","Romaine Salad","Sliced Cucumbers","Grape Tomatoes"],"note":""}
+],"sources":{}}
