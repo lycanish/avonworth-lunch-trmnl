@@ -1,28 +1,65 @@
 {% assign today = "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%Y-%m-%d" %}
-{% comment %} To preview, uncomment: {% endcomment %}
-{% comment %} {% assign today = "2026-12-08" %} {% endcomment %}
+{% comment %} To preview another date, add: assign today = "2027-01-14" {% endcomment %}
 {% assign tomorrow = today | date: "%s" | plus: 86400 | date: "%Y-%m-%d" %}
-{% assign shown = 0 %}
 
-<div class="layout layout--col" style="justify-content:space-evenly; align-items:stretch; padding:0 3vw;">
-{% for day in days %}
-  {% if day.date >= today and shown < 2 %}
-    {% assign shown = shown | plus: 1 %}
-    <div style="border-top:2px solid black; padding-top:1vh; text-align:left;">
-      <span class="label">
-        {% if day.date == today %}Today's lunch{% elsif day.date == tomorrow %}Tomorrow's lunch{% else %}{{ day.date | date: "%A" }}'s lunch{% endif %}
-        · {{ day.date | date: "%b %-d" }}{% if day.note != "" %} · {{ day.note }}{% endif %}
-      </span>
-      <div style="font-size:{% if shown == 1 %}7vh{% else %}5vh{% endif %}; font-weight:700; line-height:1.15;">{{ day.main }}</div>
-      <div style="font-size:3.8vh;"><b>Grab-n-Go:</b> {{ day.grab }}</div>
-      <div style="font-size:3.8vh;"><b>Veggies:</b> {{ day.veg | join: ", " }}</div>
-    </div>
+{% capture bag %}<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>{% endcapture %}
+{% capture carrot %}<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M3 21c2-7 5-12 9-12 2 0 3 1 3 3 0 4-5 7-12 9zM14 9l1-6M15 10l6-1"/></svg>{% endcapture %}
+{% capture cal %}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/></svg>{% endcapture %}
+
+<style>
+  .al { width:100%; height:100%; box-sizing:border-box; padding:14px; display:flex; flex-direction:column; gap:12px; background:#fff; color:#111; font-family:Inter,sans-serif; text-align:left; }
+  .al-row { display:flex; gap:12px; }
+  .al-card { flex:1; min-width:0; display:flex; flex-direction:column; border:2px solid #555; border-radius:14px; overflow:hidden; }
+  .al-head { display:flex; justify-content:space-between; padding:14px 20px; font-size:24px; background:#ccc; }
+  .al-head.next { background:#111; color:#fff; }
+  .al-body { flex:1; display:flex; flex-direction:column; gap:14px; padding:20px; }
+  .al-line { display:flex; align-items:center; gap:12px; font-size:19px; line-height:1.3; border-top:1px solid #999; padding-top:14px; }
+  .al-cell { flex:1; min-width:0; display:flex; flex-direction:column; gap:10px; padding:16px; background:#e8e8e8; border-radius:14px; }
+  .al-bar { display:flex; justify-content:space-between; align-items:center; height:44px; flex:none; padding:0 18px; background:#ddd; border-radius:10px; font-size:18px; }
+</style>
+
+<div class="al">
+  <div class="al-row" style="flex:1; min-height:0;">
+    {% assign n = 0 %}
+    {% for day in days %}
+      {% if day.date >= today %}
+        {% assign n = n | plus: 1 %}
+        {% if n <= 2 %}
+          <div class="al-card">
+            <div class="al-head {% if n == 1 %}next{% endif %}">
+              <b>{% if day.date == today %}Today{% elsif day.date == tomorrow %}Tomorrow{% else %}{{ day.date | date: "%A" }}{% endif %}</b>
+              <span>{{ day.date | date: "%b %-d" }}</span>
+            </div>
+            <div class="al-body">
+              <div style="font-size:18px; color:#555;">{{ day.note }}</div>
+              <div style="font-size:{% if day.main.size > 45 %}32{% else %}38{% endif %}px; font-weight:700; line-height:1.1;">{{ day.main }}</div>
+              <div style="flex:1;"></div>
+              <div class="al-line">{{ bag }}<span>{{ day.grab }}</span></div>
+              <div class="al-line">{{ carrot }}<span>{{ day.veg | join: ", " }}</span></div>
+            </div>
+          </div>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+    {% if n == 0 %}<div class="al-card" style="justify-content:center; align-items:center; font-size:32px;">No upcoming menu posted yet</div>{% endif %}
+  </div>
+
+  {% if n > 2 %}
+  <div class="al-row" style="height:150px; flex:none;">
+    {% assign n = 0 %}
+    {% for day in days %}
+      {% if day.date >= today %}
+        {% assign n = n | plus: 1 %}
+        {% if n > 2 and n <= 5 %}
+          <div class="al-cell">
+            <div style="display:flex; align-items:center; gap:8px; font-size:18px; color:#333;">{{ cal }}<b>{{ day.date | date: "%a %-d" }}</b></div>
+            <div style="font-size:{% if day.main.size > 40 %}19{% else %}23{% endif %}px; font-weight:600; line-height:1.2;">{{ day.main }}</div>
+          </div>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </div>
   {% endif %}
-{% endfor %}
-{% if shown == 0 %}<span class="title">No upcoming menu posted yet</span>{% endif %}
-</div>
 
-<div class="title_bar">
-  <span class="title">Avonworth Lunch</span>
-  <span class="instance">Primary / Elementary</span>
+  <div class="al-bar"><b>Avonworth Lunch</b><span>Primary / Elementary</span></div>
 </div>
